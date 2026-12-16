@@ -1,5 +1,21 @@
 [
   {
+    "id": "breach-q4-2026-breach-closeout-10-8t",
+    "quarter": "Q4 2026",
+    "date": "Dec 16, 2026",
+    "target": "2026 Breach Closeout: $10.8T Cybercrime, Syndicate Shifts & 2027 Compliance",
+    "industry": "Government, Enterprise & Critical Infrastructure",
+    "vector": "Microsoft NemesIIS zero-day chains dropping fileless ransomware on U.S. state unemployment systems, AI-driven third-party vendor breaches, and shifting syndicates (Akira, Qilin, The Gentlemen, Cl0p, Sorry).",
+    "impact": "Wednesday Executive Intelligence Briefing",
+    "penalty_usd": 0.0,
+    "service_cta": "3-Hour S.P.A. Surface Audit",
+    "cta_target": "mini_spa.html",
+    "severity": "Critical Attack",
+    "badge_color": "red",
+    "media_video": "https://youtube.com/shorts/z7hUYkGU0Q0",
+    "image": "weekly_breach_closeout_20261216.jpg"
+  },
+  {
     "id": "breach-q4-2026-healthcare-24-days-offline",
     "quarter": "Q4 2026",
     "date": "Nov 11, 2026",

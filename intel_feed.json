@@ -1,6 +1,18 @@
 [
   {
     "category": "Executive Intelligence",
+    "date": "December 16, 2026",
+    "title": "2026 Breach Closeout: $10.8T Cybercrime, Syndicate Shifts & 2027 Compliance",
+    "image": "weekly_breach_closeout_20261216.jpg",
+    "excerpt": "Wednesday Intelligence Briefing: Global cybercrime hit $10.8 trillion in 2026 with the average U.S. breach reaching $11.5M. Breaking down December's NemesIIS zero-day wave on state unemployment systems, shifting ransomware syndicates (Akira, Qilin, The Gentlemen, Cl0p, Sorry), and why NIST RMF 2.0 and SOC 2 2027 demand continuous perimeter monitoring and AI governance.",
+    "read_time": "3 min watch",
+    "badge_color": "red",
+    "link": "https://youtube.com/shorts/z7hUYkGU0Q0",
+    "youtube_url": "https://youtube.com/shorts/z7hUYkGU0Q0",
+    "video_embed_url": "https://www.youtube.com/embed/z7hUYkGU0Q0?autoplay=0&controls=1&rel=0"
+  },
+  {
+    "category": "Executive Intelligence",
     "date": "November 11, 2026",
     "title": "24 Days Offline: The Brutal Economics of Healthcare Cyber Extortion",
     "image": "weekly_healthcare_20261111.jpg",
